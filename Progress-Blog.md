@@ -8,6 +8,6 @@
 
 25/11/2018 - After having all of these components created, we had to gather them somewhere in order to have an aesthetic technical report, so we created the Scholarly HTML
 
-27/11/2018 - We gathered the evening before the presentation to establish the main 
+27/11/2018 - We gathered the evening before the presentation to establish the main aspects of the applications meant to be presented
 
 28/11/2018 - Scheduled to hold the presentation at 15:00
