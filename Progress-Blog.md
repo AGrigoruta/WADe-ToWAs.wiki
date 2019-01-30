@@ -11,3 +11,17 @@
 27/11/2018 - We gathered the evening before the presentation to establish the main aspects of the applications meant to be presented
 
 28/11/2018 - Scheduled to hold the presentation at 15:00
+
+22/12/2018 - We discussed about when we should start the actual implementation of the project and tried to split the modules in tasks so that we all have an even contribution.
+
+04/01/2019 - We designed the first prototypes of the client application using Angular, and configured Facebook's Graph API
+
+10/01/2019 - We settled on the technologies used and started rough implementations of the modules we will use from now on. Also managed to make the Facebook Login work.
+
+16/01/2019 - We coupled the Back-End to the Front-End with a few simple APIs to begin with and started some basic tests for the visualization of the data.
+
+20/01/2019 - We started doing SPARQL query testing, trying to get all the data we need for the recommendation module. Implemented the custom layer visualization using OpenLayers on the client.
+
+28/01/2019 - We implemented the recommendation system.
+
+29/01/2019 - We added the final touches on the application and did the documentation for the final presentation on Wednesday.
